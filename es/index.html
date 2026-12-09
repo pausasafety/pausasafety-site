@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pausa Safety | App de seguridad contra el calor para cuadrillas: registros, agua, descanso y sombra</title>
+<meta name="description" content="Pausa Safety es una app de seguridad contra el calor para cuadrillas de techado, jardinería y construcción. Pronóstico diario del índice de calor, recordatorios de agua, descanso y sombra, control de aclimatación, firmas de la cuadrilla y registros de prevención de enfermedades por calor que puede exportar. En español e inglés. Funciona sin señal.">
+<link rel="canonical" href="https://pausasafety.com/es/">
+<link rel="alternate" hreflang="en" href="https://pausasafety.com/">
+<link rel="alternate" hreflang="es" href="https://pausasafety.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://pausasafety.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pausa Safety: registros de seguridad contra el calor para cuadrillas">
+<meta property="og:description" content="Recordatorios de agua, descanso y sombra, reuniones de la cuadrilla y registros que puede comprobar, en menos de 2 minutos al día.">
+<meta property="og:url" content="https://pausasafety.com/es/">
+<meta property="og:locale" content="es_US">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="Pausa Safety">
+<meta property="og:image" content="https://pausasafety.com/og-image-es.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="App de seguridad contra el calor Pausa Safety: logo y pantalla Hoy con índice de calor, nivel de riesgo y próximo descanso">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pausasafety.com/og-image-es.png">
+<meta name="theme-color" content="#0F1B2D">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pausa Safety","applicationCategory":"BusinessApplication","operatingSystem":"iOS, Android","description":"Heat safety app for outdoor crews: daily heat index checks, water, rest and shade break reminders, acclimatization tracking, crew huddle sign-offs and exportable heat safety records.","inLanguage":["es","en"],"url":"https://pausasafety.com/es/","email":"hello@pausasafety.com"}
+</script>
+<style>
+:root{--navy:#0F1B2D;--navy2:#1B2A40;--orange:#F26B1D;--orange-d:#C2410C;--cream:#F5F3EF;--line:#E4E0D8;--ink:#0F1B2D;--muted:#4B5563;--red:#B91C1C;--green:#15803D}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;font-size:17px}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.12;margin:0;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--orange-d)}a:hover{color:var(--navy)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--orange-d);color:#fff}.btn-primary:hover{background:#9A3412;color:#fff}
+.btn-ghost{border-color:currentColor;color:var(--navy);background:transparent}.btn-ghost:hover{background:var(--navy);color:#fff}
+.btn-light{border-color:#fff;color:#fff}.btn-light:hover{background:#fff;color:var(--navy)}
+.eyebrow{font-family:Archivo,sans-serif;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-d)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:24px;min-height:72px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}
+.logo b{font-family:Archivo,sans-serif;font-weight:800;font-size:24px;line-height:1;display:block}
+.logo small{font-family:Archivo,sans-serif;font-weight:700;font-size:9.5px;letter-spacing:.42em;color:var(--orange-d);display:block;margin-top:2px}
+.nav-links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.nav-links a{color:var(--navy);text-decoration:none;font-weight:500;font-size:15px}.nav-links a:hover{color:var(--orange-d)}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:8px;overflow:hidden}
+.lang a{display:inline-flex;align-items:center;text-decoration:none;background:#fff;font:600 13px Inter,sans-serif;padding:8px 10px;min-height:36px;color:var(--muted)}.lang a:hover{color:var(--navy)}
+.lang a[aria-current=page]{background:var(--navy);color:#fff}
+.hero{background:var(--cream);padding:72px 0 80px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(38px,5vw,60px);font-weight:800;margin:14px 0 20px}
+.hero h1 em{font-style:normal;color:var(--orange-d)}
+.hero .lead{font-size:19px;color:var(--muted);max-width:560px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.ticks{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px;font-size:14px;font-weight:600;color:var(--navy)}
+.ticks span{display:flex;align-items:center;gap:6px}
+.ticks svg{color:var(--green)}
+section{padding:88px 0}
+.sec-head{max-width:720px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,3.6vw,42px);font-weight:800;margin:10px 0 14px}
+.sec-head p{color:var(--muted);font-size:18px}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
+.card h3{font-size:20px;margin:14px 0 8px}
+.card p{color:var(--muted);font-size:16px}
+.ico{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:#FFEDD5;color:var(--orange-d)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{border-top:3px solid var(--navy);padding-top:22px}
+.step .n{font-family:Archivo,sans-serif;font-weight:800;font-size:15px;color:var(--orange-d)}
+.step h3{font-size:22px;margin:8px 0}
+.step p{color:var(--muted)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.feat>div{background:#fff;padding:26px}
+.feat .wide{grid-column:span 2}
+.feat .ico{font-size:22px;font-weight:700}
+.feat h3{font-size:18px;margin:12px 0 6px}
+.feat p{font-size:15px;color:var(--muted)}
+.dark{background:var(--navy);color:#fff}
+.dark .sec-head p,.dark .muted{color:#CBD5E1}
+.dark .eyebrow{color:#FDBA74}
+.show{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;justify-items:center}
+.show figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.show figcaption{font-size:15px;color:#CBD5E1;max-width:280px}
+.show figcaption b{display:block;color:#fff;font-size:17px;margin-bottom:4px}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.split.rev{grid-template-columns:1.1fr .9fr}
+.list{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list svg{flex:none;margin-top:3px;color:var(--orange-d)}
+.dark .list svg{color:#FDBA74}
+.fl{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:56px}
+/* phone mockup */
+.phone{width:290px;background:var(--navy);border-radius:44px;padding:11px;box-shadow:0 30px 60px -20px rgba(15,27,45,.45)}
+.dark .phone{background:#000;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.scr{background:#fff;border-radius:34px;height:590px;overflow:hidden;display:flex;flex-direction:column;font-size:13px;color:var(--ink);text-align:left}
+.sbar{display:flex;justify-content:space-between;padding:12px 22px 4px;font-size:12px;font-weight:600}
+.shead{padding:6px 18px 10px}
+.shead small{color:var(--muted);font-size:11.5px}
+.shead h4{margin:2px 0 0;font:700 18px Archivo,sans-serif}
+.sbody{flex:1;padding:0 14px;display:flex;flex-direction:column;gap:9px}
+.alert{background:#FFEDD5;color:#7C2D12;border-radius:10px;padding:8px 10px;font-weight:600;font-size:12px;display:flex;gap:6px;align-items:center}
+.big{background:var(--navy);color:#fff;border-radius:16px;padding:14px}
+.big small{color:#CBD5E1;font-size:11px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.big .hi{font:800 46px/1 Archivo,sans-serif;margin:4px 0}
+.pill{display:inline-flex;align-items:center;gap:5px;background:var(--orange);color:#1C0A02;border-radius:999px;padding:4px 10px;font-weight:800;font-size:12px;letter-spacing:.04em}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.tile{border:1px solid var(--line);border-radius:12px;padding:10px}
+.tile small{color:var(--muted);font-size:11px;display:block}
+.tile b{font:800 22px Archivo,sans-serif}
+.okline{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:10px;font-weight:600}
+.okline .c{width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+.okline .w{width:22px;height:22px;border-radius:50%;background:#FEF3C7;color:#92400E;display:flex;align-items:center;justify-content:center;flex:none;font-weight:800;font-size:12px}
+.sos{margin-top:auto;background:var(--red);color:#fff;border-radius:14px;padding:14px;text-align:center;font:800 16px Archivo,sans-serif;letter-spacing:.04em}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:10px;padding:8px 0 14px;font-size:10.5px;color:var(--muted);text-align:center;font-weight:600}
+.tabs .on{color:var(--orange-d)}
+.chk{display:flex;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:12.5px}
+.chk i{width:18px;height:18px;border-radius:5px;background:var(--green);flex:none;display:flex;align-items:center;justify-content:center;color:#fff;font-style:normal;font-size:11px}
+.who{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font-size:12.5px}
+.sig{font-family:"Brush Script MT",cursive;font-size:17px;color:var(--navy2)}
+.badge{background:#FFEDD5;color:#7C2D12;border-radius:999px;padding:3px 8px;font-size:11px;font-weight:700}
+.badge.g{background:#DCFCE7;color:#14532D}
+.emhead{background:var(--red);color:#fff;padding:14px 18px 16px}
+.emhead h4{margin:0;font:800 22px Archivo,sans-serif}
+.call{background:var(--red);color:#fff;border-radius:14px;padding:14px;text-align:center;font:800 20px Archivo,sans-serif}
+.addr{border:2px dashed var(--line);border-radius:12px;padding:10px;font-size:12.5px}
+.sym{border-radius:12px;padding:10px;font-size:12px}
+.sym b{display:block;font-size:13px;margin-bottom:2px}
+/* browser mockup */
+.browser{background:#fff;border-radius:14px;box-shadow:0 30px 60px -24px rgba(15,27,45,.35);border:1px solid var(--line);overflow:hidden;color:var(--ink);width:100%}
+.dark .browser{box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border-color:#334155}
+.bbar{display:flex;gap:6px;align-items:center;padding:10px 14px;background:#EEF0F3;border-bottom:1px solid var(--line)}
+.bbar i{width:10px;height:10px;border-radius:50%;background:#CBD5E1}
+.bbar span{margin-left:12px;background:#fff;border-radius:6px;padding:3px 12px;font-size:12px;color:var(--muted)}
+.dash{padding:18px;font-size:13px}
+.dash h4{margin:0 0 12px;font:700 17px Archivo,sans-serif;display:flex;justify-content:space-between;align-items:center}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.kpis div{border:1px solid var(--line);border-radius:10px;padding:10px}
+.kpis small{color:var(--muted);font-size:11px;display:block}
+.kpis b{font:800 20px Archivo,sans-serif}
+.tblw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:520px}
+th{text-align:left;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;padding:8px;border-bottom:1px solid var(--line)}
+td{padding:9px 8px;border-bottom:1px solid var(--line)}
+.st{font-weight:700;font-size:11.5px;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.st.ok{background:#DCFCE7;color:#14532D}.st.wa{background:#FEF3C7;color:#78350F}.st.hi{background:#FFEDD5;color:#7C2D12}.st.vh{background:#FEE2E2;color:#7F1D1D}
+.doc{background:#fff;color:var(--ink);border-radius:8px;padding:28px;box-shadow:0 24px 50px -20px rgba(15,27,45,.35);border:1px solid var(--line);font-size:13px;max-width:460px;width:100%}
+.doc h4{margin:6px 0 2px;font:800 20px Archivo,sans-serif}
+.doc ol{margin:16px 0 0;padding-left:18px;display:grid;gap:7px}
+.doc .foot{margin-top:18px;padding-top:10px;border-top:1px solid var(--line);font-size:10.5px;color:var(--muted)}
+.states{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.states span{border:1.5px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600;background:#fff}
+.inds{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.inds div{border:1px solid var(--line);border-radius:14px;padding:18px 12px;text-align:center;font-weight:600;font-size:15px;background:#fff}
+.inds svg{color:var(--orange-d);margin-bottom:6px}
+.faq{max-width:840px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font:700 18px Archivo,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+summary::after{content:"+";color:var(--orange-d);font-size:24px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:10px;color:var(--muted)}
+.final{background:var(--orange-d);color:#fff;text-align:center}
+.final h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+.final p{font-size:19px;margin:14px auto 30px;max-width:620px;color:#FFF7ED}
+.final .btn-white{background:#fff;color:var(--navy)}.final .btn-white:hover{background:var(--navy);color:#fff}
+footer{background:var(--navy);color:#CBD5E1;padding:56px 0 40px;font-size:14px}
+.fgrid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+footer .logo{color:#fff}
+footer .logo small{color:#FDBA74}
+footer a{color:#fff}
+.flinks{display:flex;gap:22px;flex-wrap:wrap}
+.disc{margin-top:28px;padding-top:20px;border-top:1px solid #334155;max-width:900px;font-size:13px;line-height:1.6}
+@media (max-width:960px){
+ .hero-grid,.split,.split.rev{grid-template-columns:1fr}
+ .cards3,.steps,.feat,.show{grid-template-columns:1fr 1fr}
+ .inds{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fl{grid-template-columns:1fr 1fr}
+ .nav-links{display:none}
+ .hero-visual{display:flex;justify-content:center}
+}
+@media (max-width:640px){
+ .cards3,.steps,.feat,.show{grid-template-columns:1fr}
+ .inds{grid-template-columns:1fr 1fr}
+ .feat .wide{grid-column:auto}
+ .fl{grid-template-columns:1fr}
+ section{padding:64px 0}
+ .hero{padding:48px 0 56px}
+ .kpis{grid-template-columns:1fr 1fr}
+ .nav .btn{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="mark" viewBox="0 0 100 100"><path d="M10 42 L50 14 L90 42 Z" fill="#F26B1D" stroke="#F26B1D" stroke-width="6" stroke-linejoin="round"></path><rect x="33" y="44" width="11" height="44" rx="2.5" fill="currentColor"></rect><rect x="56" y="44" width="11" height="44" rx="2.5" fill="currentColor"></rect></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+</svg>
+
+<header>
+<div class="wrap nav">
+<a class="logo" href="#top" aria-label="Pausa Safety home"><svg width="40" height="40" style="color:#0F1B2D" aria-hidden="true"><use href="#mark"></use></svg><span><b>PAUSA</b><small>SAFETY</small></span></a>
+<nav class="nav-links" aria-label="Main">
+<a href="#features" data-k="nav1">Funciones</a><a href="#how" data-k="nav2">Cómo funciona</a><a href="#owners" data-k="nav3">Dueños y contratistas</a><a href="#faq" data-k="nav4">Preguntas</a>
+</nav>
+<div class="lang" role="group" aria-label="Language / Idioma"><a href="/" hreflang="en" lang="en">EN</a><a href="/es/" hreflang="es" lang="es" aria-current="page">ES</a></div>
+<a class="btn btn-primary mail" href="mailto:hello@pausasafety.com?subject=Informaci%C3%B3n%20sobre%20Pausa%20Safety" data-k="cta">Contáctenos</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<p class="eyebrow" data-k="h_eyebrow">App de seguridad contra el calor para cuadrillas</p>
+<h1 data-k="h_title" data-html="">Registros de seguridad contra el calor para su cuadrilla, <em>en 2 minutos al día.</em></h1>
+<p class="lead" data-k="h_lead">Pausa Safety le recuerda a su cuadrilla tomar agua, descansos y sombra, marca a los trabajadores que aún no están acostumbrados al calor y convierte cada día caluroso en un registro con fecha y firmas que puede mostrar a un inspector, una aseguradora o un contratista general.</p>
+<div class="cta-row"><a class="btn btn-primary mail" href="mailto:hello@pausasafety.com?subject=Informaci%C3%B3n%20sobre%20Pausa%20Safety" data-k="cta2">Contáctenos para una demostración</a><a class="btn btn-ghost" href="#how" data-k="cta3">Vea cómo funciona</a></div>
+<div class="ticks"><span><svg width="18" height="18" aria-hidden="true"><use href="#tick"></use></svg><span data-k="t1">Inglés y español</span></span><span><svg width="18" height="18" aria-hidden="true"><use href="#tick"></use></svg><span data-k="t2">Funciona sin señal</span></span><span><svg width="18" height="18" aria-hidden="true"><use href="#tick"></use></svg><span data-k="t3">iPhone y Android</span></span></div>
+</div>
+<div class="hero-visual" style="display:flex;justify-content:center">
+<div class="phone" role="img" aria-label="Pausa Safety app Today screen showing a peak heat index of 104°F, high risk, next break countdown and huddle status">
+<div class="scr">
+<div class="sbar"><span>7:12</span><span>●●● 5G</span></div>
+<div class="shead"><small data-k="m_date">Hoy · Techo en Maple St.</small><h4 data-k="m_crew">Cuadrilla 1 · Luis R.</h4></div>
+<div class="sbody">
+<div class="alert">⚠ <span data-k="m_adv">Aviso de calor hasta las 8 PM</span></div>
+<div class="big"><small data-k="m_peak">Índice de calor máximo</small><div class="hi">104°F</div><div style="display:flex;justify-content:space-between;align-items:center"><span class="pill">▲ <span data-k="m_high">ALTO</span></span><span style="font-size:12px;color:#CBD5E1" data-k="m_at">a las 3 PM · pleno sol</span></div></div>
+<div class="row2"><div class="tile"><small data-k="m_next">Próximo descanso</small><b>0:42</b></div><div class="tile"><small data-k="m_water">Revisión de agua</small><b>0:12</b></div></div>
+<div class="okline"><span class="c"><svg width="13" height="13"><use href="#tick"></use></svg></span><span data-k="m_huddle">Reunión lista · 5 de 5 firmas</span></div>
+<div class="okline"><span class="w">2</span><span data-k="m_new">Trabajadores nuevos en aclimatación</span></div>
+<div class="sos" data-k="m_sos">EMERGENCIA</div>
+</div>
+<div class="tabs"><span class="on" data-k="tab1">Hoy</span><span data-k="tab2">Cuadrilla</span><span data-k="tab3">Historial</span><span data-k="tab4">Ajustes</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="problem">
+<div class="wrap">
+<div class="sec-head"><p class="eyebrow" data-k="p_eyebrow">El problema</p><h2 data-k="p_title">Hacer lo correcto no basta si no lo puede comprobar.</h2><p data-k="p_lead">La mayoría de las cuadrillas pequeñas dan agua y sombra. Muy pocas pueden demostrarlo, día por día, cuando alguien lo pide.</p></div>
+<div class="cards3">
+<div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 3h6l1 3H8l1-3zM6 6h12v15H6z"></path><path d="M9 11h6M9 15h4"></path></svg></div><h3 data-k="p1t">Los inspectores llegan en días de calor</h3><p data-k="p1">El programa de OSHA contra el calor envía inspectores en días con aviso de calor. Preguntan por su programa, el agua, los descansos, la sombra, los trabajadores nuevos y la capacitación.</p></div>
+<div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"></path><path d="M9 21v-6h6v6"></path></svg></div><h3 data-k="p2t">Contratistas y aseguradoras piden registros</h3><p data-k="p2">Los contratistas generales piden a los subcontratistas su plan contra el calor. Las aseguradoras preguntan qué hace para prevenir enfermedades por calor. Una carpeta en la camioneta no responde ninguna de las dos cosas.</p></div>
+<div class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></div><h3 data-k="p3t">Los descansos se olvidan cuando hay prisa</h3><p data-k="p3">Con una fecha límite, nadie mira el reloj. Los trabajadores nuevos se esfuerzan demasiado en sus primeras semanas, cuando el riesgo es mayor.</p></div>
+</div>
+</div>
+</section>
+
+<section id="how" style="background:var(--cream)">
+<div class="wrap">
+<div class="sec-head"><p class="eyebrow" data-k="h2_eyebrow">Cómo funciona</p><h2 data-k="h2_title">Se configura una vez. Después, dos minutos al día.</h2></div>
+<div class="steps">
+<div class="step"><span class="n">01</span><h3 data-k="s1t">El dueño configura las cuadrillas</h3><p data-k="s1">Agregue cuadrillas, capataces, trabajadores y obras en unos cinco minutos. Pausa elige las reglas de calor del estado de cada obra y redacta su plan.</p></div>
+<div class="step"><span class="n">02</span><h3 data-k="s2t">El capataz dirige el día</h3><p data-k="s2">Cada mañana: el pronóstico de calor, una reunión rápida con firmas y luego recordatorios de descanso y agua todo el día. Un toque para confirmar. Sin escribir.</p></div>
+<div class="step"><span class="n">03</span><h3 data-k="s3t">Usted exporta los registros</h3><p data-k="s3">Cuando un inspector, una aseguradora o un contratista lo pida, exporte un PDF de la temporada con un toque, organizado como se revisan los programas contra el calor.</p></div>
+</div>
+</div>
+</section>
+
+<section id="features">
+<div class="wrap">
+<div class="sec-head"><p class="eyebrow" data-k="f_eyebrow">Funciones</p><h2 data-k="f_title">Todo lo que su programa de prevención de enfermedades por calor necesita, en una app.</h2><p data-k="f_lead">Agua, descanso, sombra, aclimatación, capacitación y respuesta a emergencias, registrados mientras su cuadrilla trabaja.</p></div>
+<div class="feat">
+<div><div class="ico">☀</div><h3 data-k="f1t">Revisión diaria del calor</h3><p data-k="f1">El pronóstico del Servicio Meteorológico Nacional para cada obra: índice de calor máximo, la hora pico, el nivel de riesgo y cualquier aviso de calor. Se ajusta para trabajo a pleno sol.</p></div>
+<div><div class="ico">✎</div><h3 data-k="f2t">Reunión matutina con firmas</h3><p data-k="f2">Una lista corta (agua, sombra, señales de enfermedad por calor, compañeros, plan de emergencia) y la firma de cada trabajador en el teléfono del capataz.</p></div>
+<div><div class="ico">⏱</div><h3 data-k="f3t">Recordatorios de descanso y agua</h3><p data-k="f3">Recordatorios según el nivel de riesgo, aun con la app cerrada y sin señal. El dueño puede hacer el horario más estricto, nunca menos. Los descansos omitidos se registran con un motivo.</p></div>
+<div><div class="ico">➚</div><h3 data-k="f4t">Control de trabajadores nuevos y que regresan</h3><p data-k="f4">Los trabajadores en sus primeros días, o que regresan después de un tiempo, llevan una etiqueta («Día 3 de 14») y aparecen primero en la reunión, con un recordatorio de ir poco a poco.</p></div>
+<div><div class="ico">✚</div><h3 data-k="f5t">Botón de emergencia</h3><p data-k="f5">En cada pantalla: llame al 911, lea al operador la dirección y las coordenadas GPS de la obra y siga los pasos para enfriar al trabajador. Después, anote un breve reporte.</p></div>
+<div><div class="ico">◉</div><h3 data-k="f6t">Fotos como prueba</h3><p data-k="f6">Fotos con hora y ubicación del agua y la sombra, guardadas en privado con el registro del día.</p></div>
+<div><div class="ico">▤</div><h3 data-k="f7t">Plan escrito contra el calor</h3><p data-k="f7">Un plan de prevención de enfermedades por calor para su empresa y sus obras, en inglés y español, actualizado cuando cambian las cuadrillas o las reglas.</p></div>
+<div><div class="ico">✓</div><h3 data-k="f8t">Registros de capacitación</h3><p data-k="f8">Capacitación corta en el teléfono del capataz, con firma de cada trabajador y aviso para quien no la ha recibido.</p></div>
+<div><div class="ico">⌖</div><h3 data-k="f9t">Reglas estatales por obra</h3><p data-k="f9">Buenas prácticas federales en todas partes, más las reglas de los estados con normas propias contra el calor. Cada obra usa las reglas del lugar donde se trabaja.</p></div>
+<div><div class="ico">⛨</div><h3 data-k="f11t">Registros confiables</h3><p data-k="f11">Cada firma y confirmación de descanso es permanente. Cualquier cambio posterior queda registrado con quién, cuándo y por qué, y aparece en la exportación.</p></div>
+<div class="wide"><div class="ico">⇩</div><h3 data-k="f12t">Exportación de la temporada con un toque</h3><p data-k="f12">Un PDF de cualquier periodo y cuadrillas: su plan, capacitación, reuniones, descansos, aclimatación, incidentes y fotos.</p></div>
+</div>
+<div class="states" aria-label="Rule sets"><span data-k="st0">Buenas prácticas federales</span><span>California</span><span>Washington</span><span>Oregon</span><span>Maryland</span><span>Nevada</span></div>
+</div>
+</section>
+
+<section class="dark" id="screens">
+<div class="wrap">
+<div class="sec-head"><p class="eyebrow" data-k="sc_eyebrow">Hecha para la obra</p><h2 data-k="sc_title">Botones grandes, buen contraste a pleno sol y nada que escribir.</h2><p data-k="sc_lead">Pensada para un capataz con guantes y el teléfono en el bolsillo. Cada acción diaria toma tres toques o menos.</p></div>
+<div class="show">
+<figure>
+<div class="phone" role="img" aria-label="Huddle screen with a checklist and worker signatures">
+<div class="scr">
+<div class="sbar"><span>7:05</span><span>●●● 5G</span></div>
+<div class="shead"><small data-k="hu_s">Antes de empezar</small><h4 data-k="hu_t">Reunión matutina</h4></div>
+<div class="sbody" style="gap:6px">
+<div class="chk"><i>✓</i><span data-k="hu1">Agua en la obra, suficiente para el día</span></div>
+<div class="chk"><i>✓</i><span data-k="hu2">Sombra cerca del trabajo</span></div>
+<div class="chk"><i>✓</i><span data-k="hu3">Repasamos señales de enfermedad por calor</span></div>
+<div class="chk"><i>✓</i><span data-k="hu4">Compañeros asignados</span></div>
+<div class="chk"><i>✓</i><span data-k="hu5">Dirección y plan de emergencia</span></div>
+<p style="font-weight:700;margin-top:8px" data-k="hu_w">Firmas de la cuadrilla</p>
+<div class="who"><span>Marco T. <span class="badge" data-k="hu_d">Día 3 de 14</span></span><span class="sig">Marco</span></div>
+<div class="who"><span>Ana P.</span><span class="sig">A. P.</span></div>
+<div class="who"><span>Jesse W.</span><span class="sig">J. Wells</span></div>
+<div class="who"><span>Rafa G.</span><span style="color:var(--muted);font-size:12px" data-k="hu_tap">Toque para firmar</span></div>
+</div>
+<div class="tabs"><span class="on" data-k="tab1">Hoy</span><span data-k="tab2">Cuadrilla</span><span data-k="tab3">Historial</span><span data-k="tab4">Ajustes</span></div>
+</div>
+</div>
+<figcaption><b data-k="c1t">Reunión en menos de un minuto</b><span data-k="c1">Lista y firmas, con hora y GPS.</span></figcaption>
+</figure>
+<figure>
+<div class="phone" role="img" aria-label="Crew roster with acclimatization badges and training status">
+<div class="scr">
+<div class="sbar"><span>12:30</span><span>●●● 5G</span></div>
+<div class="shead"><small data-k="cr_s">Cuadrilla 1 · 6 trabajadores</small><h4 data-k="cr_t">Cuadrilla</h4></div>
+<div class="sbody" style="gap:7px">
+<div class="who"><span><b>Marco T.</b><br><span style="color:var(--muted);font-size:11.5px" data-k="cr_new">Nuevo</span></span><span class="badge" data-k="hu_d">Día 3 de 14</span></div>
+<div class="who"><span><b>Dee M.</b><br><span style="color:var(--muted);font-size:11.5px" data-k="cr_back">Regresó después de 2 semanas</span></span><span class="badge">Day 6 of 14</span></div>
+<div class="who"><span><b>Ana P.</b><br><span style="color:var(--muted);font-size:11.5px" data-k="cr_tr">Capacitada el 4 de mayo</span></span><span class="badge g" data-k="cr_ok">Listo</span></div>
+<div class="who"><span><b>Jesse W.</b><br><span style="color:var(--muted);font-size:11.5px" data-k="cr_tr2">Capacitado el 4 de mayo</span></span><span class="badge g" data-k="cr_ok">Listo</span></div>
+<div class="who"><span><b>Rafa G.</b><br><span style="color:var(--muted);font-size:11.5px" data-k="cr_tr3">Falta capacitación</span></span><span class="badge" style="background:#FEE2E2;color:#7F1D1D" data-k="cr_due">Capacitar</span></div>
+<div class="who"><span><b>Luis R.</b><br><span style="color:var(--muted);font-size:11.5px" data-k="cr_fm">Capataz</span></span><span class="badge g" data-k="cr_ok">Listo</span></div>
+<div class="okline" style="margin-top:4px"><span class="w">!</span><span data-k="cr_tip">Vaya poco a poco con los nuevos y obsérvelos de cerca.</span></div>
+</div>
+<div class="tabs"><span data-k="tab1">Hoy</span><span class="on" data-k="tab2">Cuadrilla</span><span data-k="tab3">Historial</span><span data-k="tab4">Ajustes</span></div>
+</div>
+</div>
+<figcaption><b data-k="c2t">Los trabajadores nuevos se marcan solos</b><span data-k="c2">Aclimatación y capacitación de un vistazo.</span></figcaption>
+</figure>
+<figure>
+<div class="phone" role="img" aria-label="Emergency screen with a call 911 button, the site address and heat illness signs">
+<div class="scr">
+<div class="emhead"><small style="font-size:11px;opacity:.85" data-k="em_s">Quédese con el trabajador</small><h4 data-k="em_t">Emergencia</h4></div>
+<div class="sbody" style="padding-top:12px;gap:9px">
+<div class="call" data-k="em_call">Llamar al 911</div>
+<div class="addr"><b data-k="em_read">Lea esto al operador</b><br>1420 Maple St, Tulsa, OK 74120<br><span style="color:var(--muted)">36.1540° N, 95.9928° W</span></div>
+<div class="sym" style="background:#FEE2E2;color:#7F1D1D"><b data-k="em_st">Golpe de calor: llame al 911</b><span data-k="em_st2">Confusión, habla arrastrada, piel caliente, desmayo o convulsiones.</span></div>
+<div class="sym" style="background:#FFEDD5;color:#7C2D12"><b data-k="em_ex">Agotamiento por calor</b><span data-k="em_ex2">Sudor abundante, mareo, dolor de cabeza, náuseas. A la sombra, enfriar y dar agua.</span></div>
+<div class="tile"><b style="font-size:14px" data-k="em_cool">Enfríe al trabajador ya</b><small data-k="em_cool2">Sombra · aflojar ropa · agua fría o hielo · aire</small></div>
+</div>
+<div class="tabs"><span data-k="tab1">Hoy</span><span data-k="tab2">Cuadrilla</span><span data-k="tab3">Historial</span><span data-k="tab4">Ajustes</span></div>
+</div>
+</div>
+<figcaption><b data-k="c3t">Un gran botón rojo</b><span data-k="c3">La dirección, las señales y los pasos a seguir, cuando cada segundo cuenta.</span></figcaption>
+</figure>
+</div>
+<ul class="list fl">
+<li><svg width="20" height="20"><use href="#tick"></use></svg><span data-k="b1">Funciona sin señal y sincroniza después</span></li>
+<li><svg width="20" height="20"><use href="#tick"></use></svg><span data-k="b2">Inglés y español, según el idioma de cada teléfono</span></li>
+<li><svg width="20" height="20"><use href="#tick"></use></svg><span data-k="b3">Sin datos médicos ni dispositivos que llevar puestos</span></li>
+<li><svg width="20" height="20"><use href="#tick"></use></svg><span data-k="b4">La ubicación se guarda solo cuando el capataz hace algo</span></li>
+</ul>
+</div>
+</section>
+
+<section id="owners">
+<div class="wrap">
+<div class="split rev">
+<div class="browser" role="img" aria-label="Owner dashboard showing today's crews, risk levels, huddles and skipped breaks">
+<div class="bbar"><i></i><i></i><i></i><span>app.pausasafety.com</span></div>
+<div class="dash">
+<h4><span data-k="d_t">Hoy · todas las cuadrillas</span><span class="st hi" data-k="d_adv">Aviso de calor</span></h4>
+<div class="kpis"><div><small data-k="d_k1">Cuadrillas registrando</small><b>4 / 4</b></div><div><small data-k="d_k2">Reuniones firmadas</small><b>4 / 4</b></div><div><small data-k="d_k3">Descansos a tiempo</small><b>31 / 33</b></div><div><small data-k="d_k4">En aclimatación</small><b>3</b></div></div>
+<div class="tblw"><table>
+<thead><tr><th data-k="d_c1">Cuadrilla</th><th data-k="d_c2">Obra</th><th data-k="d_c3">Índice máx.</th><th data-k="d_c4">Riesgo</th><th data-k="d_c5">Descansos omitidos</th></tr></thead>
+<tbody>
+<tr><td>Crew 1 · Luis R.</td><td>Maple St. reroof</td><td>104°F</td><td><span class="st hi" data-k="d_high">Alto</span></td><td>0</td></tr>
+<tr><td>Crew 2 · Dana K.</td><td>Brookside HOA</td><td>101°F</td><td><span class="st wa" data-k="d_mod">Moderado</span></td><td><span class="st wa" data-k="d_sk">1 · «colado en curso»</span></td></tr>
+<tr><td>Crew 3 · Omar S.</td><td>Riverside Plaza</td><td>108°F</td><td><span class="st vh" data-k="d_vh">Muy alto</span></td><td>1 · <span data-k="d_sk2">«elevador parado»</span></td></tr>
+<tr><td>Crew 4 · Beto L.</td><td>Elm Ct. landscaping</td><td>99°F</td><td><span class="st wa" data-k="d_mod">Moderado</span></td><td>0</td></tr>
+</tbody></table></div>
+</div>
+</div>
+<div>
+<p class="eyebrow" data-k="o_eyebrow">Para dueños</p>
+<h2 style="font-size:clamp(30px,3.6vw,42px);font-weight:800;margin:10px 0 14px" data-k="o_title">Vea cada cuadrilla, cada día de calor, en una sola pantalla.</h2>
+<p class="muted" style="color:var(--muted);font-size:18px" data-k="o_lead">En su teléfono o en el panel web, vea qué cuadrillas han registrado, quién está en aclimatación y cualquier descanso omitido el mismo día, cuando todavía hay tiempo de corregirlo.</p>
+<ul class="list">
+<li><svg width="20" height="20"><use href="#tick"></use></svg><span data-k="o1">Varias cuadrillas y obras en distintos estados</span></li>
+<li><svg width="20" height="20"><use href="#tick"></use></svg><span data-k="o2">Alertas el mismo día por descansos omitidos o tarde</span></li>
+<li><svg width="20" height="20"><use href="#tick"></use></svg><span data-k="o3">Horarios de descanso más estrictos para su empresa, si los quiere</span></li>
+<li><svg width="20" height="20"><use href="#tick"></use></svg><span data-k="o4">Exportación en PDF de cualquier periodo y cuadrillas</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:var(--cream)" id="gc">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="eyebrow" data-k="g_eyebrow">Para contratistas generales</p>
+<h2 style="font-size:clamp(30px,3.6vw,42px);font-weight:800;margin:10px 0 14px" data-k="g_title">Sepa que sus subcontratistas siguen el plan contra el calor.</h2>
+<p style="color:var(--muted);font-size:18px" data-k="g_lead">Invite a sus subcontratistas a compartir sus registros de Pausa para su proyecto. Vea los registros diarios, reuniones y descansos de cada uno en un solo lugar, sin juntar PDFs por correo.</p>
+<ul class="list">
+<li><svg width="20" height="20"><use href="#tick"></use></svg><span data-k="g1">Acceso de solo lectura, por proyecto</span></li>
+<li><svg width="20" height="20"><use href="#tick"></use></svg><span data-k="g2">Los subcontratistas siguen siendo dueños de sus registros</span></li>
+<li><svg width="20" height="20"><use href="#tick"></use></svg><span data-k="g3">Una sola exportación para toda la obra</span></li>
+</ul>
+</div>
+<div class="doc" role="img" aria-label="Sample season export PDF table of contents" style="justify-self:center">
+<span class="eyebrow" style="font-size:11px" data-k="x_e">Exportación de temporada · PDF</span>
+<h4 data-k="x_t">Registros de seguridad contra el calor</h4>
+<p style="color:var(--muted)">ACME Roofing LLC · Crew 1 · May 1 – Sep 30</p>
+<ol>
+<li data-k="x1">Plan escrito y reglas aplicadas</li>
+<li data-k="x2">Firmas de capacitación</li>
+<li data-k="x3">Registros diarios: pronóstico, riesgo, avisos</li>
+<li data-k="x4">Descansos de agua, reposo y sombra</li>
+<li data-k="x5">Registros de aclimatación</li>
+<li data-k="x6">Firmas de reuniones y fotos</li>
+<li data-k="x7">Incidentes e historial de cambios</li>
+</ol>
+<p class="foot" data-k="x_f">Pausa Safety le ayuda a planear y registrar medidas contra el calor. No garantiza la seguridad de nadie ni su cumplimiento de ninguna ley.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="industries">
+<div class="wrap">
+<div class="sec-head"><p class="eyebrow" data-k="i_eyebrow">Para quién es</p><h2 data-k="i_title">Hecha para las cuadrillas que trabajan bajo el calor.</h2></div>
+<div class="inds">
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 12l9-7 9 7M6 10v10h12V10"></path></svg><br><span data-k="in1">Techado</span></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21V11M12 11c-4 0-6-3-6-6 4 0 6 2 6 6zM12 13c4 0 6-3 6-6-4 0-6 2-6 6z"></path></svg><br><span data-k="in2">Jardinería</span></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 20h18M5 20V9h14v11M9 9V5h6v4"></path></svg><br><span data-k="in3">Concreto y pavimento</span></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"></path></svg><br><span data-k="in4">Servicios públicos y solar</span></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20c4-8 12-8 16 0M12 4v8"></path></svg><br><span data-k="in5">Agricultura</span></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 21h18M6 21V5l6-2 6 2v16M10 9h4M10 13h4"></path></svg><br><span data-k="in6">Contratistas generales</span></div>
+</div>
+</div>
+</section>
+
+<section id="faq" style="background:var(--cream)">
+<div class="wrap faq">
+<div class="sec-head"><p class="eyebrow">FAQ</p><h2 data-k="q_title">Preguntas de dueños y capataces</h2></div>
+<details><summary data-k="q1">¿Funciona sin señal?</summary><p data-k="a1">Sí. Todo se guarda primero en el teléfono, los recordatorios funcionan sin conexión y los registros se sincronizan cuando vuelve la señal.</p></details>
+<details><summary data-k="q2">¿Está en español?</summary><p data-k="a2">Sí. La app sigue el idioma de cada teléfono, así que el capataz puede usarla en español y el dueño en inglés. Las listas, la capacitación y el PDF vienen en ambos idiomas.</p></details>
+<details><summary data-k="q3">¿Qué reglas de calor sigue?</summary><p data-k="a3">Cada obra usa un conjunto de reglas: buenas prácticas federales basadas en las guías de OSHA y NIOSH, o las reglas de los estados con normas propias (California, Washington, Oregón, Maryland y Nevada). Cada conjunto indica sus fuentes oficiales.</p></details>
+<details><summary data-k="q4">¿Rastrea la salud o la ubicación de los trabajadores?</summary><p data-k="a4">No. Pausa registra condiciones y acciones (pronóstico, descansos, agua, sombra, firmas), no información médica. La ubicación se guarda solo cuando el capataz hace algo, como iniciar una reunión o tomar una foto. No hay rastreo en segundo plano.</p></details>
+<details><summary data-k="q5">¿En qué se diferencia de la app Heat Safety Tool de OSHA-NIOSH?</summary><p data-k="a5">Esa app gratuita muestra el índice de calor y recomendaciones para su ubicación. Pausa usa el mismo tipo de pronóstico y agrega lo que una cuadrilla necesita: reuniones, recordatorios de descanso, control de aclimatación, capacitación y registros que puede exportar.</p></details>
+<details><summary data-k="q6">¿Usar Pausa hace que mi empresa cumpla con la ley?</summary><p data-k="a6">Ninguna app puede lograrlo por sí sola. Pausa le ayuda a planear las medidas contra el calor y a llevar un registro. Usted debe seguir las reglas que le aplican y usar su buen juicio en la obra.</p></details>
+<details><summary data-k="q7">¿Cuánto cuesta?</summary><p data-k="a7">El precio depende de cuántas cuadrillas tiene. Escríbanos y le explicamos.</p></details>
+</div>
+</section>
+
+<section class="final">
+<div class="wrap">
+<h2 data-k="z_title">Vea Pausa en los teléfonos de su cuadrilla.</h2>
+<p data-k="z_lead">Cuéntenos de sus cuadrillas y le mostramos cómo Pausa se adapta a su verano.</p>
+<a class="btn btn-white mail" href="mailto:hello@pausasafety.com?subject=Informaci%C3%B3n%20sobre%20Pausa%20Safety" data-k="z_cta">Escriba a hello@pausasafety.com</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="fgrid">
+<a class="logo" href="#top" aria-label="Pausa Safety home"><svg width="40" height="40" style="color:#fff" aria-hidden="true"><use href="#mark"></use></svg><span><b>PAUSA</b><small>SAFETY</small></span></a>
+<nav class="flinks" aria-label="Footer"><a href="#features" data-k="nav1">Funciones</a><a href="#faq">FAQ</a><a href="/privacy.html" data-k="ft1">Privacidad</a><a href="/terms.html" data-k="ft2">Términos</a><a href="mailto:hello@pausasafety.com" data-k="ft3">Soporte</a></nav>
+</div>
+<p class="disc" data-k="disc">Pausa Safety le ayuda a planear y registrar medidas contra el calor. No garantiza la seguridad de nadie ni su cumplimiento de ninguna ley. Siga las reglas locales, use su juicio y llame al 911 ante cualquier señal de golpe de calor.</p>
+<p style="margin-top:14px;font-size:13px">© 2026 Pausa Safety · hello@pausasafety.com</p>
+</div>
+</footer>
+
+
+
+
+</body>
+</html>

@@ -6,12 +6,27 @@
 <title>Pausa Safety | Heat Safety App for Outdoor Crews: Heat Log, Breaks &amp; Records</title>
 <meta name="description" content="Pausa Safety is a heat safety app for roofing, landscaping and construction crews. Daily heat index checks, water, rest and shade break reminders, acclimatization tracking, crew sign-offs and exportable heat illness prevention records. English and Spanish. Works offline.">
 <link rel="canonical" href="https://pausasafety.com/">
+<link rel="alternate" hreflang="en" href="https://pausasafety.com/">
+<link rel="alternate" hreflang="es" href="https://pausasafety.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://pausasafety.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pausa Safety: Heat safety records for outdoor crews">
 <meta property="og:description" content="Water, rest and shade reminders, crew huddles and heat records your crew can prove, in under 2 minutes a day.">
 <meta property="og:url" content="https://pausasafety.com/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_US">
+<meta property="og:site_name" content="Pausa Safety">
+<meta property="og:image" content="https://pausasafety.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pausa Safety heat safety app: logo and Today screen with heat index, risk level and break countdown">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pausasafety.com/og-image.png">
 <meta name="theme-color" content="#0F1B2D">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F1B2D'/%3E%3Cpath d='M14 46 L50 20 L86 46 Z' fill='%23F26B1D' stroke='%23F26B1D' stroke-width='6' stroke-linejoin='round'/%3E%3Crect x='34' y='48' width='11' height='36' rx='2.5' fill='%23fff'/%3E%3Crect x='55' y='48' width='11' height='36' rx='2.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
@@ -40,8 +55,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .nav-links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
 .nav-links a{color:var(--navy);text-decoration:none;font-weight:500;font-size:15px}.nav-links a:hover{color:var(--orange-d)}
 .lang{display:flex;border:1.5px solid var(--line);border-radius:8px;overflow:hidden}
-.lang button{border:0;background:#fff;font:600 13px Inter,sans-serif;padding:8px 10px;min-height:36px;cursor:pointer;color:var(--muted)}
-.lang button[aria-pressed=true]{background:var(--navy);color:#fff}
+.lang a{display:inline-flex;align-items:center;text-decoration:none;background:#fff;font:600 13px Inter,sans-serif;padding:8px 10px;min-height:36px;color:var(--muted)}.lang a:hover{color:var(--navy)}
+.lang a[aria-current=page]{background:var(--navy);color:#fff}
 .hero{background:var(--cream);padding:72px 0 80px;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
 .hero h1{font-size:clamp(38px,5vw,60px);font-weight:800;margin:14px 0 20px}
@@ -197,8 +212,8 @@ footer a{color:#fff}
 <nav class="nav-links" aria-label="Main">
 <a href="#features" data-k="nav1">Features</a><a href="#how" data-k="nav2">How it works</a><a href="#owners" data-k="nav3">Owners &amp; GCs</a><a href="#faq" data-k="nav4">FAQ</a>
 </nav>
-<div class="lang" role="group" aria-label="Language / Idioma"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button></div>
-<a class="btn btn-primary mail" href="mailto:hello@pausasafety.com" data-k="cta">Contact us</a>
+<div class="lang" role="group" aria-label="Language / Idioma"><a href="/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/es/" hreflang="es" lang="es">ES</a></div>
+<a class="btn btn-primary mail" href="mailto:hello@pausasafety.com?subject=Pausa%20Safety%20information" data-k="cta">Contact us</a>
 </div>
 </header>
 
@@ -209,7 +224,7 @@ footer a{color:#fff}
 <p class="eyebrow" data-k="h_eyebrow">Heat safety app for outdoor crews</p>
 <h1 data-k="h_title" data-html>Heat safety records for your crew, <em>in 2 minutes a day.</em></h1>
 <p class="lead" data-k="h_lead">Pausa Safety reminds your crew to take water, rest and shade breaks, flags workers who aren't used to the heat yet, and turns every hot day into a dated, signed record you can hand to an inspector, an insurer or a general contractor.</p>
-<div class="cta-row"><a class="btn btn-primary mail" href="mailto:hello@pausasafety.com" data-k="cta2">Contact us for a demo</a><a class="btn btn-ghost" href="#how" data-k="cta3">See how it works</a></div>
+<div class="cta-row"><a class="btn btn-primary mail" href="mailto:hello@pausasafety.com?subject=Pausa%20Safety%20information" data-k="cta2">Contact us for a demo</a><a class="btn btn-ghost" href="#how" data-k="cta3">See how it works</a></div>
 <div class="ticks"><span><svg width="18" height="18" aria-hidden="true"><use href="#tick"/></svg><span data-k="t1">English &amp; Spanish</span></span><span><svg width="18" height="18" aria-hidden="true"><use href="#tick"/></svg><span data-k="t2">Works offline</span></span><span><svg width="18" height="18" aria-hidden="true"><use href="#tick"/></svg><span data-k="t3">iPhone &amp; Android</span></span></div>
 </div>
 <div class="hero-visual" style="display:flex;justify-content:center">
@@ -441,7 +456,7 @@ footer a{color:#fff}
 <div class="wrap">
 <h2 data-k="z_title">See Pausa on your crew's phones.</h2>
 <p data-k="z_lead">Tell us about your crews and we'll show you how Pausa fits your summer.</p>
-<a class="btn btn-white mail" href="mailto:hello@pausasafety.com" data-k="z_cta">Email hello@pausasafety.com</a>
+<a class="btn btn-white mail" href="mailto:hello@pausasafety.com?subject=Pausa%20Safety%20information" data-k="z_cta">Email hello@pausasafety.com</a>
 </div>
 </section>
 </main>
@@ -450,86 +465,13 @@ footer a{color:#fff}
 <div class="wrap">
 <div class="fgrid">
 <a class="logo" href="#top" aria-label="Pausa Safety home"><svg width="40" height="40" style="color:#fff" aria-hidden="true"><use href="#mark"/></svg><span><b>PAUSA</b><small>SAFETY</small></span></a>
-<nav class="flinks" aria-label="Footer"><a href="#features" data-k="nav1">Features</a><a href="#faq">FAQ</a><a href="privacy.html" data-k="ft1">Privacy</a><a href="terms.html" data-k="ft2">Terms</a><a href="mailto:hello@pausasafety.com" data-k="ft3">Support</a></nav>
+<nav class="flinks" aria-label="Footer"><a href="#features" data-k="nav1">Features</a><a href="#faq">FAQ</a><a href="privacy.html" data-k="ft1">Privacy</a><a href="terms.html" data-k="ft2">Terms</a><a href="mailto:hello@pausasafety.com?subject=Pausa%20Safety%20information" data-k="ft3">Support</a></nav>
 </div>
 <p class="disc" data-k="disc">Pausa Safety helps you plan and record heat-safety steps. It does not guarantee anyone's safety or your compliance with any law. Follow your local rules, use your judgment, and call 911 for any sign of heat stroke.</p>
 <p style="margin-top:14px;font-size:13px">© 2026 Pausa Safety · hello@pausasafety.com</p>
 </div>
 </footer>
 
-<script>
-(function(){
-var ES={
-nav1:"Funciones",nav2:"Cómo funciona",nav3:"Dueños y contratistas",nav4:"Preguntas",cta:"Contáctenos",
-h_eyebrow:"App de seguridad contra el calor para cuadrillas",h_title:"Registros de seguridad contra el calor para su cuadrilla, <em>en 2 minutos al día.</em>",
-h_lead:"Pausa Safety le recuerda a su cuadrilla tomar agua, descansos y sombra, marca a los trabajadores que aún no están acostumbrados al calor y convierte cada día caluroso en un registro con fecha y firmas que puede mostrar a un inspector, una aseguradora o un contratista general.",
-cta2:"Contáctenos para una demostración",cta3:"Vea cómo funciona",t1:"Inglés y español",t2:"Funciona sin señal",t3:"iPhone y Android",
-m_date:"Hoy · Techo en Maple St.",m_crew:"Cuadrilla 1 · Luis R.",m_adv:"Aviso de calor hasta las 8 PM",m_peak:"Índice de calor máximo",m_high:"ALTO",m_at:"a las 3 PM · pleno sol",m_next:"Próximo descanso",m_water:"Revisión de agua",m_huddle:"Reunión lista · 5 de 5 firmas",m_new:"Trabajadores nuevos en aclimatación",m_sos:"EMERGENCIA",tab1:"Hoy",tab2:"Cuadrilla",tab3:"Historial",tab4:"Ajustes",
-p_eyebrow:"El problema",p_title:"Hacer lo correcto no basta si no lo puede comprobar.",p_lead:"La mayoría de las cuadrillas pequeñas dan agua y sombra. Muy pocas pueden demostrarlo, día por día, cuando alguien lo pide.",
-p1t:"Los inspectores llegan en días de calor",p1:"El programa de OSHA contra el calor envía inspectores en días con aviso de calor. Preguntan por su programa, el agua, los descansos, la sombra, los trabajadores nuevos y la capacitación.",
-p2t:"Contratistas y aseguradoras piden registros",p2:"Los contratistas generales piden a los subcontratistas su plan contra el calor. Las aseguradoras preguntan qué hace para prevenir enfermedades por calor. Una carpeta en la camioneta no responde ninguna de las dos cosas.",
-p3t:"Los descansos se olvidan cuando hay prisa",p3:"Con una fecha límite, nadie mira el reloj. Los trabajadores nuevos se esfuerzan demasiado en sus primeras semanas, cuando el riesgo es mayor.",
-h2_eyebrow:"Cómo funciona",h2_title:"Se configura una vez. Después, dos minutos al día.",
-s1t:"El dueño configura las cuadrillas",s1:"Agregue cuadrillas, capataces, trabajadores y obras en unos cinco minutos. Pausa elige las reglas de calor del estado de cada obra y redacta su plan.",
-s2t:"El capataz dirige el día",s2:"Cada mañana: el pronóstico de calor, una reunión rápida con firmas y luego recordatorios de descanso y agua todo el día. Un toque para confirmar. Sin escribir.",
-s3t:"Usted exporta los registros",s3:"Cuando un inspector, una aseguradora o un contratista lo pida, exporte un PDF de la temporada con un toque, organizado como se revisan los programas contra el calor.",
-f_eyebrow:"Funciones",f_title:"Todo lo que su programa de prevención de enfermedades por calor necesita, en una app.",f_lead:"Agua, descanso, sombra, aclimatación, capacitación y respuesta a emergencias, registrados mientras su cuadrilla trabaja.",
-f1t:"Revisión diaria del calor",f1:"El pronóstico del Servicio Meteorológico Nacional para cada obra: índice de calor máximo, la hora pico, el nivel de riesgo y cualquier aviso de calor. Se ajusta para trabajo a pleno sol.",
-f2t:"Reunión matutina con firmas",f2:"Una lista corta (agua, sombra, señales de enfermedad por calor, compañeros, plan de emergencia) y la firma de cada trabajador en el teléfono del capataz.",
-f3t:"Recordatorios de descanso y agua",f3:"Recordatorios según el nivel de riesgo, aun con la app cerrada y sin señal. El dueño puede hacer el horario más estricto, nunca menos. Los descansos omitidos se registran con un motivo.",
-f4t:"Control de trabajadores nuevos y que regresan",f4:"Los trabajadores en sus primeros días, o que regresan después de un tiempo, llevan una etiqueta («Día 3 de 14») y aparecen primero en la reunión, con un recordatorio de ir poco a poco.",
-f5t:"Botón de emergencia",f5:"En cada pantalla: llame al 911, lea al operador la dirección y las coordenadas GPS de la obra y siga los pasos para enfriar al trabajador. Después, anote un breve reporte.",
-f6t:"Fotos como prueba",f6:"Fotos con hora y ubicación del agua y la sombra, guardadas en privado con el registro del día.",
-f7t:"Plan escrito contra el calor",f7:"Un plan de prevención de enfermedades por calor para su empresa y sus obras, en inglés y español, actualizado cuando cambian las cuadrillas o las reglas.",
-f8t:"Registros de capacitación",f8:"Capacitación corta en el teléfono del capataz, con firma de cada trabajador y aviso para quien no la ha recibido.",
-f9t:"Reglas estatales por obra",f9:"Buenas prácticas federales en todas partes, más las reglas de los estados con normas propias contra el calor. Cada obra usa las reglas del lugar donde se trabaja.",
-f11t:"Registros confiables",f11:"Cada firma y confirmación de descanso es permanente. Cualquier cambio posterior queda registrado con quién, cuándo y por qué, y aparece en la exportación.",
-f12t:"Exportación de la temporada con un toque",f12:"Un PDF de cualquier periodo y cuadrillas: su plan, capacitación, reuniones, descansos, aclimatación, incidentes y fotos.",
-st0:"Buenas prácticas federales",
-sc_eyebrow:"Hecha para la obra",sc_title:"Botones grandes, buen contraste a pleno sol y nada que escribir.",sc_lead:"Pensada para un capataz con guantes y el teléfono en el bolsillo. Cada acción diaria toma tres toques o menos.",
-hu_s:"Antes de empezar",hu_t:"Reunión matutina",hu1:"Agua en la obra, suficiente para el día",hu2:"Sombra cerca del trabajo",hu3:"Repasamos señales de enfermedad por calor",hu4:"Compañeros asignados",hu5:"Dirección y plan de emergencia",hu_w:"Firmas de la cuadrilla",hu_d:"Día 3 de 14",hu_tap:"Toque para firmar",
-c1t:"Reunión en menos de un minuto",c1:"Lista y firmas, con hora y GPS.",
-cr_s:"Cuadrilla 1 · 6 trabajadores",cr_t:"Cuadrilla",cr_new:"Nuevo",cr_back:"Regresó después de 2 semanas",cr_tr:"Capacitada el 4 de mayo",cr_tr2:"Capacitado el 4 de mayo",cr_tr3:"Falta capacitación",cr_ok:"Listo",cr_due:"Capacitar",cr_fm:"Capataz",cr_tip:"Vaya poco a poco con los nuevos y obsérvelos de cerca.",
-c2t:"Los trabajadores nuevos se marcan solos",c2:"Aclimatación y capacitación de un vistazo.",
-em_s:"Quédese con el trabajador",em_t:"Emergencia",em_call:"Llamar al 911",em_read:"Lea esto al operador",em_st:"Golpe de calor: llame al 911",em_st2:"Confusión, habla arrastrada, piel caliente, desmayo o convulsiones.",em_ex:"Agotamiento por calor",em_ex2:"Sudor abundante, mareo, dolor de cabeza, náuseas. A la sombra, enfriar y dar agua.",em_cool:"Enfríe al trabajador ya",em_cool2:"Sombra · aflojar ropa · agua fría o hielo · aire",
-c3t:"Un gran botón rojo",c3:"La dirección, las señales y los pasos a seguir, cuando cada segundo cuenta.",
-b1:"Funciona sin señal y sincroniza después",b2:"Inglés y español, según el idioma de cada teléfono",b3:"Sin datos médicos ni dispositivos que llevar puestos",b4:"La ubicación se guarda solo cuando el capataz hace algo",
-d_t:"Hoy · todas las cuadrillas",d_adv:"Aviso de calor",d_k1:"Cuadrillas registrando",d_k2:"Reuniones firmadas",d_k3:"Descansos a tiempo",d_k4:"En aclimatación",d_c1:"Cuadrilla",d_c2:"Obra",d_c3:"Índice máx.",d_c4:"Riesgo",d_c5:"Descansos omitidos",d_high:"Alto",d_mod:"Moderado",d_vh:"Muy alto",d_sk:"1 · «colado en curso»",d_sk2:"«elevador parado»",
-o_eyebrow:"Para dueños",o_title:"Vea cada cuadrilla, cada día de calor, en una sola pantalla.",o_lead:"En su teléfono o en el panel web, vea qué cuadrillas han registrado, quién está en aclimatación y cualquier descanso omitido el mismo día, cuando todavía hay tiempo de corregirlo.",
-o1:"Varias cuadrillas y obras en distintos estados",o2:"Alertas el mismo día por descansos omitidos o tarde",o3:"Horarios de descanso más estrictos para su empresa, si los quiere",o4:"Exportación en PDF de cualquier periodo y cuadrillas",
-g_eyebrow:"Para contratistas generales",g_title:"Sepa que sus subcontratistas siguen el plan contra el calor.",g_lead:"Invite a sus subcontratistas a compartir sus registros de Pausa para su proyecto. Vea los registros diarios, reuniones y descansos de cada uno en un solo lugar, sin juntar PDFs por correo.",
-g1:"Acceso de solo lectura, por proyecto",g2:"Los subcontratistas siguen siendo dueños de sus registros",g3:"Una sola exportación para toda la obra",
-x_e:"Exportación de temporada · PDF",x_t:"Registros de seguridad contra el calor",x1:"Plan escrito y reglas aplicadas",x2:"Firmas de capacitación",x3:"Registros diarios: pronóstico, riesgo, avisos",x4:"Descansos de agua, reposo y sombra",x5:"Registros de aclimatación",x6:"Firmas de reuniones y fotos",x7:"Incidentes e historial de cambios",x_f:"Pausa Safety le ayuda a planear y registrar medidas contra el calor. No garantiza la seguridad de nadie ni su cumplimiento de ninguna ley.",
-i_eyebrow:"Para quién es",i_title:"Hecha para las cuadrillas que trabajan bajo el calor.",in1:"Techado",in2:"Jardinería",in3:"Concreto y pavimento",in4:"Servicios públicos y solar",in5:"Agricultura",in6:"Contratistas generales",
-q_title:"Preguntas de dueños y capataces",
-q1:"¿Funciona sin señal?",a1:"Sí. Todo se guarda primero en el teléfono, los recordatorios funcionan sin conexión y los registros se sincronizan cuando vuelve la señal.",
-q2:"¿Está en español?",a2:"Sí. La app sigue el idioma de cada teléfono, así que el capataz puede usarla en español y el dueño en inglés. Las listas, la capacitación y el PDF vienen en ambos idiomas.",
-q3:"¿Qué reglas de calor sigue?",a3:"Cada obra usa un conjunto de reglas: buenas prácticas federales basadas en las guías de OSHA y NIOSH, o las reglas de los estados con normas propias (California, Washington, Oregón, Maryland y Nevada). Cada conjunto indica sus fuentes oficiales.",
-q4:"¿Rastrea la salud o la ubicación de los trabajadores?",a4:"No. Pausa registra condiciones y acciones (pronóstico, descansos, agua, sombra, firmas), no información médica. La ubicación se guarda solo cuando el capataz hace algo, como iniciar una reunión o tomar una foto. No hay rastreo en segundo plano.",
-q5:"¿En qué se diferencia de la app Heat Safety Tool de OSHA-NIOSH?",a5:"Esa app gratuita muestra el índice de calor y recomendaciones para su ubicación. Pausa usa el mismo tipo de pronóstico y agrega lo que una cuadrilla necesita: reuniones, recordatorios de descanso, control de aclimatación, capacitación y registros que puede exportar.",
-q6:"¿Usar Pausa hace que mi empresa cumpla con la ley?",a6:"Ninguna app puede lograrlo por sí sola. Pausa le ayuda a planear las medidas contra el calor y a llevar un registro. Usted debe seguir las reglas que le aplican y usar su buen juicio en la obra.",
-q7:"¿Cuánto cuesta?",a7:"El precio depende de cuántas cuadrillas tiene. Escríbanos y le explicamos.",
-z_title:"Vea Pausa en los teléfonos de su cuadrilla.",z_lead:"Cuéntenos de sus cuadrillas y le mostramos cómo Pausa se adapta a su verano.",z_cta:"Escriba a hello@pausasafety.com",
-ft1:"Privacidad",ft2:"Términos",ft3:"Soporte",
-disc:"Pausa Safety le ayuda a planear y registrar medidas contra el calor. No garantiza la seguridad de nadie ni su cumplimiento de ninguna ley. Siga las reglas locales, use su juicio y llame al 911 ante cualquier señal de golpe de calor."
-};
-var EN={};
-var els=document.querySelectorAll('[data-k]');
-els.forEach(function(el){var k=el.getAttribute('data-k');if(!(k in EN))EN[k]=el.hasAttribute('data-html')?el.innerHTML:el.textContent;});
-var subj={en:"Pausa Safety information",es:"Información sobre Pausa Safety"};
-function setLang(l){
-var d=l==='es'?ES:EN;
-els.forEach(function(el){var k=el.getAttribute('data-k');if(d[k]==null)return;if(el.hasAttribute('data-html'))el.innerHTML=d[k];else el.textContent=d[k];});
-document.documentElement.lang=l;
-document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lang')===l?'true':'false');});
-document.querySelectorAll('a.mail').forEach(function(a){a.href='mailto:hello@pausasafety.com?subject='+encodeURIComponent(subj[l]);});
-try{localStorage.setItem('pausa-lang',l);}catch(e){}
-}
-document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang'));});});
-var start='en';
-try{var q=new URLSearchParams(location.search).get('lang');var s=localStorage.getItem('pausa-lang');start=q||s||((navigator.language||'').toLowerCase().indexOf('es')===0?'es':'en');}catch(e){}
-setLang(start==='es'?'es':'en');
-})();
-</script>
+
 </body>
 </html>
