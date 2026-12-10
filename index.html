@@ -54,6 +54,9 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdro
 .logo small{font-family:Archivo,sans-serif;font-weight:700;font-size:9.5px;letter-spacing:.42em;color:var(--orange-d);display:block;margin-top:2px}
 .nav-links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
 .nav-links a{color:var(--navy);text-decoration:none;font-weight:500;font-size:15px}.nav-links a:hover{color:var(--orange-d)}
+.menu-btn{display:none;align-items:center;justify-content:center;width:46px;height:46px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--navy);cursor:pointer;padding:0}
+.menu-btn .x{display:none}header.open .menu-btn .bars{display:none}header.open .menu-btn .x{display:block}
+.nav-links .menu-only{display:none}
 .lang{display:flex;border:1.5px solid var(--line);border-radius:8px;overflow:hidden}
 .lang a{display:inline-flex;align-items:center;text-decoration:none;background:#fff;font:600 13px Inter,sans-serif;padding:8px 10px;min-height:36px;color:var(--muted)}.lang a:hover{color:var(--navy)}
 .lang a[aria-current=page]{background:var(--navy);color:#fff}
@@ -181,6 +184,14 @@ footer a{color:#fff}
 .flinks{display:flex;gap:22px;flex-wrap:wrap}
 .disc{margin-top:28px;padding-top:20px;border-top:1px solid #334155;max-width:900px;font-size:13px;line-height:1.6}
 @media (max-width:960px){
+ .menu-btn{display:inline-flex}
+ .lang{margin-left:auto}
+ header.open .nav-links{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;margin:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 18px 30px -18px rgba(15,27,45,.35);padding:4px 24px 18px}
+ header.open .nav-links a{padding:15px 0;border-bottom:1px solid var(--line);font-size:18px}
+ header.open .nav-links a:last-child{border-bottom:0}
+ header.open .nav-links .menu-only{display:block;margin-top:14px;text-align:center;background:var(--orange-d);color:#fff;border-radius:10px;border:0}
+}
+@media (max-width:960px){
  .hero-grid,.split,.split.rev{grid-template-columns:1fr}
  .cards3,.steps,.feat,.show{grid-template-columns:1fr 1fr}
  .inds{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -209,11 +220,11 @@ footer a{color:#fff}
 <header>
 <div class="wrap nav">
 <a class="logo" href="#top" aria-label="Pausa Safety home"><svg width="40" height="40" style="color:#0F1B2D" aria-hidden="true"><use href="#mark"/></svg><span><b>PAUSA</b><small>SAFETY</small></span></a>
-<nav class="nav-links" aria-label="Main">
+<nav class="nav-links" id="site-menu" aria-label="Main">
 <a href="#features" data-k="nav1">Features</a><a href="#how" data-k="nav2">How it works</a><a href="#owners" data-k="nav3">Owners &amp; GCs</a><a href="#faq" data-k="nav4">FAQ</a><a href="/guides/">Guides</a>
-</nav>
+<a class="menu-only" href="mailto:hello@pausasafety.com?subject=Pausa%20Safety%20information">Contact us</a></nav>
 <div class="lang" role="group" aria-label="Language / Idioma"><a href="/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/es/" hreflang="es" lang="es">ES</a></div>
-<a class="btn btn-primary mail" href="mailto:hello@pausasafety.com?subject=Pausa%20Safety%20information" data-k="cta">Contact us</a>
+<a class="btn btn-primary mail" href="mailto:hello@pausasafety.com?subject=Pausa%20Safety%20information" data-k="cta">Contact us</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu"><svg class="bars" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 </div>
 </header>
 
@@ -473,5 +484,13 @@ footer a{color:#fff}
 </footer>
 
 
+<script>
+(function(){var h=document.querySelector('header'),b=h&&h.querySelector('.menu-btn');if(!b)return;
+function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');}
+b.addEventListener('click',function(){set(!h.classList.contains('open'));});
+h.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+document.addEventListener('click',function(e){if(!h.contains(e.target))set(false);});})();
+</script>
 </body>
 </html>
