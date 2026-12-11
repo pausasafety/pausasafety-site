@@ -24,7 +24,10 @@
   </url>
   <url>
     <loc>https://pausasafety.com/guides/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/"/>
   </url>
   <url>
     <loc>https://pausasafety.com/guides/acclimatization-schedule.html</loc>
@@ -55,5 +58,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/acclimatization-schedule.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/aclimatacion-al-calor.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/acclimatization-schedule.html"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/es/guias/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/"/>
   </url>
 </urlset>
