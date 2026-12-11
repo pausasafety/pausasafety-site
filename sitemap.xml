@@ -66,4 +66,18 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/"/>
   </url>
+  <url>
+    <loc>https://pausasafety.com/guides/heat-stress-toolbox-talk.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/heat-stress-toolbox-talk.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/charla-seguridad-calor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/heat-stress-toolbox-talk.html"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/es/guias/charla-seguridad-calor.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/heat-stress-toolbox-talk.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/charla-seguridad-calor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/heat-stress-toolbox-talk.html"/>
+  </url>
 </urlset>
