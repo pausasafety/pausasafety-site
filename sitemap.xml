@@ -84,4 +84,18 @@
     <loc>https://pausasafety.com/guides/osha-heat-regulations.html</loc>
     <lastmod>2026-12-15</lastmod>
   </url>
+  <url>
+    <loc>https://pausasafety.com/tools/heat-index-calculator.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/tools/heat-index-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/herramientas/calculadora-indice-de-calor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/tools/heat-index-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/es/herramientas/calculadora-indice-de-calor.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/tools/heat-index-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/herramientas/calculadora-indice-de-calor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/tools/heat-index-calculator.html"/>
+  </url>
 </urlset>
