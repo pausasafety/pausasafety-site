@@ -108,4 +108,18 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/lista-inspeccion-calor-osha.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/osha-heat-inspection-checklist.html"/>
   </url>
+  <url>
+    <loc>https://pausasafety.com/tools/wbgt-calculator.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/tools/wbgt-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/herramientas/calculadora-wbgt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/tools/wbgt-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/es/herramientas/calculadora-wbgt.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/tools/wbgt-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/herramientas/calculadora-wbgt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/tools/wbgt-calculator.html"/>
+  </url>
 </urlset>
