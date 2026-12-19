@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B2XB59FHQ8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B2XB59FHQ8');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heat Advisory Checker by ZIP Code (Today's Heat Index) | Pausa Safety</title>
+<meta name="description" content="Check for a heat advisory or extreme heat warning by ZIP code, and see today's peak heat index for outdoor work. Live National Weather Service data.">
+<link rel="canonical" href="https://pausasafety.com/tools/heat-advisory-checker.html">
+<link rel="alternate" hreflang="en" href="https://pausasafety.com/tools/heat-advisory-checker.html">
+<link rel="alternate" hreflang="es" href="https://pausasafety.com/es/herramientas/alertas-de-calor.html">
+<link rel="alternate" hreflang="x-default" href="https://pausasafety.com/tools/heat-advisory-checker.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Heat advisory checker by ZIP code">
+<meta property="og:description" content="Check for a heat advisory or extreme heat warning by ZIP code, and see today's peak heat index for outdoor work. Live National Weather Service data.">
+<meta property="og:url" content="https://pausasafety.com/tools/heat-advisory-checker.html">
+<meta property="og:site_name" content="Pausa Safety">
+<meta property="og:image" content="https://pausasafety.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F1B2D">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600;700&display=swap">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Heat advisory checker by ZIP code", "url": "https://pausasafety.com/tools/heat-advisory-checker.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "en", "description": "Check for a heat advisory or extreme heat warning by ZIP code, and see today's peak heat index for outdoor work. Live National Weather Service data.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Pausa Safety", "url": "https://pausasafety.com/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pausasafety.com/"}, {"@type": "ListItem", "position": 2, "name": "Heat advisory checker", "item": "https://pausasafety.com/tools/heat-advisory-checker.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a heat advisory?", "acceptedAnswer": {"@type": "Answer", "text": "A heat advisory is a National Weather Service alert that heat is high enough for heat illness to be likely, especially for people working outside. Each local weather office sets its own trigger, based mostly on the forecast heat index."}}, {"@type": "Question", "name": "What is the difference between a heat advisory and an extreme heat warning?", "acceptedAnswer": {"@type": "Answer", "text": "A heat advisory means heat illness is likely without precautions. An extreme heat warning is issued for more dangerous heat that is expected or already happening. Extreme heat warnings were called excessive heat warnings until March 2025."}}, {"@type": "Question", "name": "Does OSHA require anything during a heat advisory?", "acceptedAnswer": {"@type": "Answer", "text": "There is no federal OSHA heat standard yet, but OSHA's heat emphasis program focuses inspections on days with a heat advisory or warning. Some states, such as California, Washington and Oregon, have their own heat rules."}}]}]</script>
+<style>*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0F1B2D;line-height:1.65;font-size:17px;background:#fff}
+a{color:#C2410C}a:hover{color:#0F1B2D}
+header{border-bottom:1px solid #E4E0D8;background:#fff}
+.bar{max-width:1100px;margin:0 auto;padding:0 24px;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#0F1B2D}
+.logo b{font:800 24px/1 Archivo,sans-serif;display:block}
+.logo small{font:700 9.5px Archivo,sans-serif;letter-spacing:.42em;color:#C2410C;display:block;margin-top:2px}
+.nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.nav a{color:#0F1B2D;text-decoration:none;font-weight:500;font-size:15px}.nav a:hover{color:#C2410C}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:#C2410C;color:#fff!important;font-weight:600;text-decoration:none}
+.btn:hover{background:#9A3412}
+main{max-width:780px;margin:0 auto;padding:40px 24px 72px}
+.crumbs{font-size:14px;color:#4B5563;margin-bottom:18px}.crumbs a{color:#4B5563}
+.eyebrow{font:700 13px Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C2410C}
+h1{font:800 clamp(32px,5vw,44px)/1.1 Archivo,sans-serif;margin:10px 0 14px;letter-spacing:-.01em}
+h2{font:700 25px/1.25 Archivo,sans-serif;margin:44px 0 12px}
+h3{font:700 18px/1.3 Inter,sans-serif;margin:26px 0 8px}
+.lead{font-size:19px;color:#374151}
+p,li{color:#1F2937}
+ul,ol{padding-left:22px}li{margin:6px 0}
+.answer{background:#F5F3EF;border-radius:14px;padding:20px 22px;margin:26px 0}
+.answer strong{display:block;font:700 13px Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#C2410C;margin-bottom:6px}
+.tw{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:15.5px;min-width:480px}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid #E4E0D8;padding:11px 10px}
+th{font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:#4B5563;background:#FAFAF8}
+.check{list-style:none;padding:0}
+.check li{padding-left:34px;position:relative;margin:12px 0}
+.check li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border:2px solid #C2410C;border-radius:5px}
+.warn{border-left:4px solid #B91C1C;background:#FEF2F2;padding:14px 18px;border-radius:0 10px 10px 0;margin:22px 0}
+.cta{background:#0F1B2D;color:#fff;border-radius:18px;padding:28px;margin:48px 0 8px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.cta p{color:#CBD5E1;margin:6px 0 0}
+.cta h2{color:#fff;margin:0;font-size:22px}
+.cta div{flex:1 1 320px}
+.src{font-size:15px}.src li{color:#374151}
+.disc{font-size:14px;color:#4B5563;border-top:1px solid #E4E0D8;margin-top:36px;padding-top:16px}
+footer{background:#0F1B2D;color:#CBD5E1;font-size:14px}
+footer .bar{min-height:88px}
+footer a{color:#fff;margin-left:18px}
+.dl{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+.btn2{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;border:2px solid #C2410C;color:#C2410C!important;font-weight:600;text-decoration:none}
+.btn2:hover{background:#FFF7ED}
+.script{border:1px solid #E4E0D8;border-radius:14px;padding:6px 22px 14px;margin:18px 0}
+.script h3{color:#C2410C}
+.calc{background:#F5F3EF;border-radius:18px;padding:24px;margin:26px 0}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.field input[type=number]{width:100%;min-height:52px;font:600 22px Inter,sans-serif;padding:0 14px;border:2px solid #D6D1C7;border-radius:10px;background:#fff;color:#0F1B2D}
+.field input:focus{outline:none;border-color:#C2410C}
+.unit{display:inline-flex;border:2px solid #D6D1C7;border-radius:10px;overflow:hidden;margin-top:8px}
+.unit button{border:0;background:#fff;padding:8px 16px;font:600 15px Inter,sans-serif;cursor:pointer;color:#0F1B2D}
+.unit button[aria-pressed=true]{background:#0F1B2D;color:#fff}
+.opts{margin-top:16px;display:grid;gap:10px}
+.opts label{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;cursor:pointer}
+.opts input{width:22px;height:22px;accent-color:#C2410C;flex:none;margin-top:1px}
+.result{margin-top:20px;border-radius:14px;padding:20px 22px;background:#fff;border-left:8px solid #9CA3AF}
+.result .hi{font:800 46px/1 Archivo,sans-serif}
+.result .lvl{font:800 20px Archivo,sans-serif;margin-top:6px}
+.result ul{margin:12px 0 0}
+.result .note{font-size:14.5px;color:#4B5563;margin-top:10px}
+.l0{border-color:#9CA3AF}.l1{border-color:#EAB308}.l2{border-color:#F26B1D}.l3{border-color:#DC2626}.l4{border-color:#7F1D1D}
+.chart td,.chart th{text-align:center;padding:6px 4px;font-size:13.5px;border:1px solid #fff}
+.chart table{min-width:640px}
+.c0{background:#F3F4F6}.c1{background:#FEF08A}.c2{background:#FDBA74}.c3{background:#F87171;color:#fff}.c4{background:#7F1D1D;color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px;margin:10px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:16px;height:16px;border-radius:4px}
+.printonly{display:none}
+{.row{grid-template-columns:1fr}}
+.field select,.field input[type=date],.field input[type=time]{width:100%;min-height:52px;font:500 17px Inter,sans-serif;padding:0 12px;border:2px solid #D6D1C7;border-radius:10px;background:#fff;color:#0F1B2D}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:16px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.pair div{background:#F5F3EF;border-radius:10px;padding:10px 12px}
+.pair b{font:800 30px Archivo,sans-serif;display:block}
+.linkbtn{background:none;border:0;color:#C2410C;font:600 15px Inter,sans-serif;cursor:pointer;padding:6px 0;text-decoration:underline}
+.zipline{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+.zipline .field{flex:1 1 200px}
+.go{min-height:52px;padding:0 26px;border:0;border-radius:10px;background:#C2410C;color:#fff;font:700 17px Inter,sans-serif;cursor:pointer}
+.go:disabled{opacity:.6}
+.alert{border-radius:12px;padding:14px 16px;margin:12px 0 0;background:#FEF2F2;border:2px solid #DC2626}
+.alert.adv{background:#FFF7ED;border-color:#F26B1D}
+.alert.ok{background:#F0FDF4;border-color:#16A34A}
+.alert b{display:block;font:800 19px Archivo,sans-serif}
+.alert small{display:block;color:#4B5563;margin-top:4px;font-size:14px}
+.hours{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:10px}
+.hours div{background:#F5F3EF;border-radius:8px;padding:6px 4px;text-align:center;font-size:13px;border-bottom:4px solid #D1D5DB}
+.hours b{display:block;font-size:17px}
+.hours .k1{border-color:#EAB308}.hours .k2{border-color:#F26B1D}.hours .k3{border-color:#DC2626}.hours .k4{border-color:#7F1D1D}
+.place{font:800 22px Archivo,sans-serif}
+.result:empty{display:none}
+@media (max-width:640px){.hours{grid-template-columns:repeat(4,minmax(0,1fr))}.row3{grid-template-columns:1fr}}
+@media (max-width:640px){.nav .hide{display:none}}</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="/" aria-label="Pausa Safety"><svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true"><path d="M10 42 L50 14 L90 42 Z" fill="#F26B1D" stroke="#F26B1D" stroke-width="6" stroke-linejoin="round"/><rect x="33" y="44" width="11" height="44" rx="2.5" fill="#0F1B2D"/><rect x="56" y="44" width="11" height="44" rx="2.5" fill="#0F1B2D"/></svg><span><b>PAUSA</b><small>SAFETY</small></span></a>
+<nav class="nav" aria-label="Main"><a class="hide" href="/#features">Features</a><a href="/guides/">Guides</a><a href="/es/herramientas/alertas-de-calor.html" lang="es" hreflang="es">Español</a><a class="btn" href="mailto:hello@pausasafety.com?subject=Pausa%20Safety%20information">Contact us</a></nav>
+</div></header>
+<main>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › Heat advisory checker</nav>
+<p class="eyebrow">Free tool</p>
+<h1>Heat advisory checker by ZIP code</h1>
+<p class="lead">Enter a job site's ZIP code to see any active heat advisory or extreme heat warning, plus the forecast peak heat index for today and tomorrow. Live data from the National Weather Service.</p>
+<form class="calc" id="f" aria-label="Heat advisory checker by ZIP code">
+<div class="zipline">
+<div class="field"><label for="zip">Job site ZIP code</label><input id="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="74107" style="width:100%;min-height:52px;font:600 22px Inter,sans-serif;padding:0 14px;border:2px solid #D6D1C7;border-radius:10px;background:#fff;color:#0F1B2D;box-sizing:border-box"></div>
+<button class="go" id="go" type="submit">Check</button>
+</div>
+<button type="button" class="linkbtn" id="geo">Use my location</button>
+<div id="out" class="result" aria-live="polite"></div>
+</form>
+<h2>What the heat alerts mean</h2>
+<p>The National Weather Service issues three kinds of heat alerts. Each local office sets its own criteria, based mostly on the forecast heat index, so the trigger in Phoenix is higher than in Minneapolis.</p>
+<ul>
+<li><b>Heat Advisory:</b> hot enough that heat illness is likely for people working or exercising outside, especially without breaks.</li>
+<li><b>Extreme Heat Watch:</b> dangerous heat is possible in the next few days. Time to plan schedules, water and shade.</li>
+<li><b>Extreme Heat Warning:</b> dangerous heat is expected or happening now. Heavy outdoor work needs to change or stop.</li>
+</ul>
+<p>Before March 2025 the watch and warning were called "Excessive Heat." Only the names changed.</p>
+<h2>What to do on a heat advisory day</h2>
+<ul class="check">
+<li>Hold a short heat huddle before work: signs of heat illness, buddy pairs, the site address for 911.</li>
+<li>Have cool water on site, enough for about 1 cup per worker every 15 to 20 minutes.</li>
+<li>Set up shade near the work and schedule rest breaks in it.</li>
+<li>Move the heaviest work to early morning.</li>
+<li>Watch new and returning workers most closely. Most heat deaths happen in a worker's first days.</li>
+<li>Write down what you did: water, breaks, who was trained. A dated record is what an inspector will ask for.</li>
+</ul>
+<h2>Heat advisories and OSHA</h2>
+<p>There is no federal OSHA heat standard yet. Under OSHA's National Emphasis Program on heat, inspectors focus on outdoor work on days with a heat advisory or warning, and when the heat index is 80°F or higher. See our guide to <a href="/guides/osha-heat-regulations.html">OSHA heat regulations</a> for what they look for, and the <a href="/guides/state-heat-rules.html">state heat rules</a> if you work in a state with its own standard.</p>
+<h2>How this checker works</h2>
+<p>Your ZIP code is converted to an approximate location (the center of the ZIP code area). The checker then asks the National Weather Service for active alerts at that point and for the hourly forecast. It calculates the heat index for each hour with the weather service's formula, the same one our <a href="/tools/heat-index-calculator.html">heat index calculator</a> uses, and colors it by OSHA's worksite risk levels. For sun, wind and workload, use the <a href="/tools/wbgt-calculator.html">WBGT calculator</a>.</p>
+<p>Large ZIP codes can cover more than one forecast area, so check the National Weather Service at weather.gov for your exact site when it matters.</p>
+<div class="warn"><b>Watch the crew, not just the forecast.</b> Heat illness can happen without any alert. Confusion, slurred speech, fainting or seizures can mean heat stroke: call 911 and cool the worker right away.</div>
+<section class="cta"><div><h2>The heat check, done for every job site</h2><p>Pausa Safety checks the National Weather Service forecast for each job site every morning, shows the risk level and break schedule, and records the huddle your crew signs.</p></div><a class="btn" href="mailto:hello@pausasafety.com?subject=Pausa%20Safety%20information">Contact us</a></section>
+<h2>Related</h2><ul><li><a href="/tools/heat-index-calculator.html">Heat index calculator for work crews</a></li><li><a href="/tools/wbgt-calculator.html">WBGT calculator for work crews</a></li><li><a href="/guides/osha-heat-regulations.html">OSHA heat regulations</a></li><li><a href="/guides/heat-stress-toolbox-talk.html">Heat stress toolbox talk (free PDF)</a></li></ul>
+<h2>Common questions</h2>
+<h3>What is a heat advisory?</h3><p>A heat advisory is a National Weather Service alert that heat is high enough for heat illness to be likely, especially for people working outside. Each local weather office sets its own trigger, based mostly on the forecast heat index.</p><h3>What is the difference between a heat advisory and an extreme heat warning?</h3><p>A heat advisory means heat illness is likely without precautions. An extreme heat warning is issued for more dangerous heat that is expected or already happening. Extreme heat warnings were called excessive heat warnings until March 2025.</p><h3>Does OSHA require anything during a heat advisory?</h3><p>There is no federal OSHA heat standard yet, but OSHA's heat emphasis program focuses inspections on days with a heat advisory or warning. Some states, such as California, Washington and Oregon, have their own heat rules.</p>
+<h2>Sources</h2><ul class="src"><li><a href="https://www.weather.gov/safety/heat-ww" rel="nofollow noopener">National Weather Service: Heat watches, warnings and advisories</a></li><li><a href="https://www.weather.gov/news/250310-heat-hazard" rel="nofollow noopener">National Weather Service: Excessive heat renamed extreme heat (2025)</a></li><li><a href="https://www.weather.gov/documentation/services-web-api" rel="nofollow noopener">National Weather Service API</a></li><li><a href="https://www.osha.gov/heat-exposure" rel="nofollow noopener">OSHA: Heat</a></li></ul>
+<p class="disc">Last reviewed December 19, 2026. Alerts and forecasts come from the National Weather Service and can change at any time; ZIP locations are approximate. This tool is for planning, not a substitute for official alerts or your own judgment. Pausa Safety helps you plan and record heat-safety steps; it does not guarantee anyone's safety or your compliance with any law. Follow your local rules, use your judgment, and call 911 for any sign of heat stroke.</p>
+</main>
+<footer><div class="bar"><span>© 2026 Pausa Safety LLC</span><nav><a href="/">Home</a><a href="/guides/">Guides</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav></div></footer>
+<script>
+(function(){
+var L={"zip": "Job site ZIP code", "go": "Check", "geo": "Use my location", "loading": "Checking the National Weather Service…", "badzip": "Enter a 5-digit ZIP code.", "nozip": "We couldn't find that ZIP code. Try a nearby ZIP, or use your location.", "nws": "The National Weather Service didn't respond. Try again in a minute.", "nogeo": "Location not available. Enter a ZIP code instead.", "noheat": "No heat alerts right now", "noheat2": "No heat advisory, extreme heat watch or extreme heat warning is active for this location.", "until": "Until", "other": "Other active weather alerts:", "today": "Today", "tomorrow": "Tomorrow", "peak": "Peak heat index", "at": "at", "next": "Next 12 hours (heat index, shade)", "lv": ["Low heat risk", "Lower risk (caution)", "Moderate risk", "High risk", "Very high to extreme risk"], "act": ["Normal precautions: water and shade available.", "Water, shade and rest available; ease in new workers; know the emergency plan.", "Set a work/rest schedule, heat huddle before work, watch new workers closely.", "Longer, more frequent breaks in shade; cooling; buddy system; move heavy work to cooler hours.", "Reschedule or stop heavy work that isn't essential. Be ready to call 911 and cool a worker."], "nep": "Heat index of 80°F or higher: OSHA's heat emphasis program prioritizes inspections on days like this.", "nepadv": "A heat alert is active: OSHA's heat emphasis program prioritizes inspections on heat advisory and warning days.", "shade": "Forecast heat index is for shade. Full sun can add up to 15°F.", "nofc": "Hourly forecast not available for this location right now.", "checked": "Checked", "src": "Source: National Weather Service", "share": "Bookmark this page to check this ZIP again:", "names": {}}, LOC='en-US';
+var $=function(i){return document.getElementById(i);};
+function hiF(T,RH){
+  var s=0.5*(T+61.0+((T-68.0)*1.2)+(RH*0.094));
+  if((s+T)/2<80) return s;
+  var hi=-42.379+2.04901523*T+10.14333127*RH-0.22475541*T*RH-0.00683783*T*T-0.05481717*RH*RH+0.00122874*T*T*RH+0.00085282*T*RH*RH-0.00000199*T*T*RH*RH;
+  if(RH<13&&T>=80&&T<=112) hi-=((13-RH)/4)*Math.sqrt((17-Math.abs(T-95))/17);
+  else if(RH>85&&T>=80&&T<=87) hi+=((RH-85)/10)*((87-T)/5);
+  return hi;
+}
+function lvl(h){return h<80?0:h<91?1:h<103?2:h<115?3:4;}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function j(u){return fetch(u).then(function(r){if(!r.ok)throw r.status;return r.json();});}
+function hr(iso,tz){try{return new Date(iso).toLocaleTimeString(LOC,{hour:'numeric',timeZone:tz});}catch(e){return iso.slice(11,16);}}
+function when(iso,tz){try{return new Date(iso).toLocaleString(LOC,{weekday:'short',hour:'numeric',minute:'2-digit',timeZone:tz});}catch(e){return iso;}}
+var out=$('out'),btn=$('go');
+function msg(t){out.className='result';out.innerHTML='<p>'+t+'</p>';}
+function check(lat,lon,place){
+  lat=(+lat).toFixed(4);lon=(+lon).toFixed(4);
+  msg(L.loading);btn.disabled=true;
+  var A=j('https://api.weather.gov/alerts/active?point='+lat+','+lon).catch(function(){return null;});
+  var P=j('https://api.weather.gov/points/'+lat+','+lon).then(function(p){
+    return j(p.properties.forecastHourly).then(function(f){return {p:p,f:f};}).catch(function(){return {p:p,f:null};});
+  }).catch(function(){return null;});
+  Promise.all([A,P]).then(function(r){
+    btn.disabled=false;var a=r[0],pf=r[1];
+    if(!a&&!pf){msg(L.nws);return;}
+    var tz=pf&&pf.p.properties.timeZone||undefined;
+    if(!place&&pf&&pf.p.properties.relativeLocation){var rl=pf.p.properties.relativeLocation.properties;place=rl.city+', '+rl.state;}
+    var html='<div class="place">'+esc(place||'')+'</div>';
+    var feats=(a&&a.features)||[],heat=[],other=[];
+    feats.forEach(function(x){var p=x.properties;(/heat/i.test(p.event)?heat:other).push(p);});
+    if(heat.length){heat.forEach(function(p){var nm=L.names[p.event]?L.names[p.event]+' ('+p.event+')':p.event;
+      html+='<div class="alert'+(/advisory/i.test(p.event)?' adv':'')+'"><b>'+esc(nm)+'</b>'+(p.ends||p.expires?'<small>'+L.until+' '+esc(when(p.ends||p.expires,tz))+'</small>':'')+(p.headline?'<small>'+esc(p.headline)+'</small>':'')+'</div>';});}
+    else if(a){html+='<div class="alert ok"><b>'+L.noheat+'</b><small>'+L.noheat2+'</small></div>';}
+    if(other.length){var seen={};html+='<p class="note">'+L.other+' '+other.filter(function(p){if(seen[p.event])return false;return seen[p.event]=1;}).map(function(p){return esc(p.event);}).join(', ')+'</p>';}
+    var per=pf&&pf.f&&pf.f.properties&&pf.f.properties.periods;
+    if(per&&per.length){
+      var pts=per.map(function(x){var T=x.temperatureUnit==='C'?x.temperature*9/5+32:x.temperature,R=x.relativeHumidity&&x.relativeHumidity.value;return {t:x.startTime,d:x.startTime.slice(0,10),T:T,h:R==null?T:hiF(T,R)};});
+      var days=[];pts.forEach(function(x){if(days.indexOf(x.d)<0)days.push(x.d);});
+      var peakAll=-999;
+      days.slice(0,2).forEach(function(d,i){var best=null;pts.forEach(function(x){if(x.d===d&&(!best||x.h>best.h))best=x;});
+        var l=lvl(best.h);if(i===0)peakAll=best.h;else peakAll=Math.max(peakAll,best.h);
+        html+='<div style="margin-top:16px"><div class="note" style="margin:0">'+(i?L.tomorrow:L.today)+' · '+L.peak+'</div><div class="hi" style="font-size:40px">'+Math.round(best.h)+'°F <span style="font-size:16px;font-weight:600;color:#4B5563">'+L.at+' '+esc(hr(best.t,tz))+'</span></div><div class="lvl">'+L.lv[l]+'</div><p style="margin:4px 0 0">'+L.act[l]+'</p></div>';});
+      html+='<p class="note" style="margin-top:16px;font-weight:600;color:#0F1B2D">'+L.next+'</p><div class="hours">'+pts.slice(0,12).map(function(x){return '<div class="k'+lvl(x.h)+'">'+esc(hr(x.t,tz))+'<b>'+Math.round(x.h)+'°</b></div>';}).join('')+'</div>';
+      html+='<p class="note">'+L.shade+'</p>';
+      if(heat.length)html+='<p class="note"><b>'+L.nepadv+'</b></p>';else if(peakAll>=80)html+='<p class="note"><b>'+L.nep+'</b></p>';
+      out.className='result l'+Math.max(lvl(peakAll),heat.length?2:0);
+    } else {html+='<p class="note">'+L.nofc+'</p>';out.className='result'+(heat.length?' l3':'');if(heat.length)html+='<p class="note"><b>'+L.nepadv+'</b></p>';}
+    html+='<p class="note">'+L.checked+' '+esc(new Date().toLocaleString(LOC,{hour:'numeric',minute:'2-digit',month:'short',day:'numeric'}))+' · '+L.src+'</p>';
+    out.innerHTML=html;
+  });
+}
+function byZip(){
+  var z=$('zip').value.replace(/\D/g,'');
+  if(z.length!==5){msg(L.badzip);return;}
+  try{localStorage.setItem('pausaZip',z);}catch(e){}
+  try{history.replaceState(null,'','?zip='+z);}catch(e){}
+  msg(L.loading);btn.disabled=true;
+  fetch('https://api.zippopotam.us/us/'+z).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+    var p=d.places[0];check(p.latitude,p.longitude,p['place name']+', '+p['state abbreviation']+' '+z);
+  }).catch(function(){btn.disabled=false;msg(L.nozip);});
+}
+$('f').addEventListener('submit',function(e){e.preventDefault();byZip();});
+$('geo').addEventListener('click',function(){
+  if(!navigator.geolocation){msg(L.nogeo);return;}
+  navigator.geolocation.getCurrentPosition(function(p){check(p.coords.latitude,p.coords.longitude,'');},function(){msg(L.nogeo);});
+});
+var q=(location.search.match(/zip=(\d{5})/)||[])[1],saved=null;
+try{saved=localStorage.getItem('pausaZip');}catch(e){}
+if(q){$('zip').value=q;byZip();}else if(saved){$('zip').value=saved;}
+})();
+</script>
+</body>
+</html>
