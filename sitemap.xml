@@ -136,4 +136,18 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/herramientas/alertas-de-calor.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/tools/heat-advisory-checker.html"/>
   </url>
+  <url>
+    <loc>https://pausasafety.com/tools/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/tools/"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/es/herramientas/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/herramientas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/tools/"/>
+  </url>
 </urlset>
