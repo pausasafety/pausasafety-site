@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://pausasafety.com/guides/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/"/>
@@ -49,7 +49,7 @@
   </url>
   <url>
     <loc>https://pausasafety.com/guides/state-heat-rules.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://pausasafety.com/guides/oklahoma-heat-safety.html</loc>
@@ -64,7 +64,7 @@
   </url>
   <url>
     <loc>https://pausasafety.com/es/guias/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/"/>
@@ -85,7 +85,7 @@
   </url>
   <url>
     <loc>https://pausasafety.com/guides/osha-heat-regulations.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://pausasafety.com/tools/heat-index-calculator.html</loc>
@@ -149,5 +149,33 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/tools/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/herramientas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/tools/"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/news/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/noticias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/news/"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/es/noticias/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/noticias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/news/"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/news/arizona-heat-rule-2026.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/news/arizona-heat-rule-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/noticias/arizona-norma-calor-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/news/arizona-heat-rule-2026.html"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/es/noticias/arizona-norma-calor-2026.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/news/arizona-heat-rule-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/noticias/arizona-norma-calor-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/news/arizona-heat-rule-2026.html"/>
   </url>
 </urlset>
