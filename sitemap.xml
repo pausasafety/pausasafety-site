@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://pausasafety.com/guides/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/"/>
@@ -45,7 +45,17 @@
   </url>
   <url>
     <loc>https://pausasafety.com/guides/heat-illness-prevention-plan.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/heat-illness-prevention-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/plan-prevencion-calor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/heat-illness-prevention-plan.html"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/es/guias/plan-prevencion-calor.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/heat-illness-prevention-plan.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/plan-prevencion-calor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/heat-illness-prevention-plan.html"/>
   </url>
   <url>
     <loc>https://pausasafety.com/guides/state-heat-rules.html</loc>
@@ -64,7 +74,7 @@
   </url>
   <url>
     <loc>https://pausasafety.com/es/guias/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/"/>
