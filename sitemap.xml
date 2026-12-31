@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://pausasafety.com/guides/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/"/>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://pausasafety.com/es/guias/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/"/>
@@ -187,5 +187,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/news/arizona-heat-rule-2026.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/noticias/arizona-norma-calor-2026.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/news/arizona-heat-rule-2026.html"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/guides/heat-safety-toolbox-talks.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/heat-safety-toolbox-talks.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/charlas-de-seguridad-calor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/heat-safety-toolbox-talks.html"/>
+  </url>
+  <url>
+    <loc>https://pausasafety.com/es/guias/charlas-de-seguridad-calor.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pausasafety.com/guides/heat-safety-toolbox-talks.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pausasafety.com/es/guias/charlas-de-seguridad-calor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pausasafety.com/guides/heat-safety-toolbox-talks.html"/>
   </url>
 </urlset>
